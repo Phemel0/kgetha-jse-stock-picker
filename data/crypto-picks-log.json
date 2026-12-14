@@ -2913,5 +2913,60 @@
     "score": 70.8
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "picks": [
+   {
+    "id": "just",
+    "symbol": "JST",
+    "score": 79.1
+   },
+   {
+    "id": "bittorrent",
+    "symbol": "BTT",
+    "score": 78.3
+   },
+   {
+    "id": "figure-heloc",
+    "symbol": "FIGR_HELOC",
+    "score": 76.3
+   },
+   {
+    "id": "ape-and-pepe",
+    "symbol": "APEPE",
+    "score": 74
+   },
+   {
+    "id": "superstate-short-duration-us-government-securities-fund-ustb",
+    "symbol": "USTB",
+    "score": 73.2
+   },
+   {
+    "id": "hashnote-usyc",
+    "symbol": "USYC",
+    "score": 73
+   },
+   {
+    "id": "spiko-amundi-overnight-swap-fund-eur",
+    "symbol": "EURSAFO",
+    "score": 72.4
+   },
+   {
+    "id": "leo-token",
+    "symbol": "LEO",
+    "score": 72.2
+   },
+   {
+    "id": "janus-henderson-anemoy-aaa-clo-fund",
+    "symbol": "JAAA",
+    "score": 71.6
+   },
+   {
+    "id": "tron",
+    "symbol": "TRX",
+    "score": 71.5
+   }
+  ]
  }
 ]
