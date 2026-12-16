@@ -2975,52 +2975,52 @@
    {
     "id": "just",
     "symbol": "JST",
-    "score": 78.9
+    "score": 78.4
    },
    {
     "id": "bittorrent",
     "symbol": "BTT",
-    "score": 78.4
-   },
-   {
-    "id": "figure-heloc",
-    "symbol": "FIGR_HELOC",
-    "score": 77.3
+    "score": 76.9
    },
    {
     "id": "ape-and-pepe",
     "symbol": "APEPE",
-    "score": 74.5
+    "score": 75.9
+   },
+   {
+    "id": "figure-heloc",
+    "symbol": "FIGR_HELOC",
+    "score": 75.4
    },
    {
     "id": "superstate-short-duration-us-government-securities-fund-ustb",
     "symbol": "USTB",
-    "score": 73.8
+    "score": 74.9
    },
    {
     "id": "hashnote-usyc",
     "symbol": "USYC",
-    "score": 73.6
-   },
-   {
-    "id": "spiko-amundi-overnight-swap-fund-eur",
-    "symbol": "EURSAFO",
-    "score": 73.1
+    "score": 74.1
    },
    {
     "id": "janus-henderson-anemoy-aaa-clo-fund",
     "symbol": "JAAA",
-    "score": 72.5
+    "score": 73.4
+   },
+   {
+    "id": "spiko-amundi-overnight-swap-fund-eur",
+    "symbol": "EURSAFO",
+    "score": 73
    },
    {
     "id": "leo-token",
     "symbol": "LEO",
-    "score": 72.4
+    "score": 72.7
    },
    {
     "id": "tron",
     "symbol": "TRX",
-    "score": 72.3
+    "score": 72.1
    }
   ]
  }
